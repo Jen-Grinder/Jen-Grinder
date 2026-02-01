@@ -1,10 +1,6 @@
 ## Hi there 👋
 
 ### Cytometry in R - Starter Questions
-**Jen-Grinder/Jen-Grinder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
-Cytometry In R
 
 Location: Berkeley, California, USA
 
